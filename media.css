@@ -1,0 +1,1126 @@
+/* https://nicepage.com/website-templates/preview/faces-of-modern-fashion-25148?device=desktop */
+@media(max-width:1440px){
+    .s_body{
+        height:140vh;
+    }
+    .art_1{
+        top: 20%;
+        left: 25%;
+    }
+    .art_1 img{
+        width: 420px;
+        height: 510px;
+    }
+    .bg_1{
+        bottom: 130px;
+    }
+    .bg_1 img{
+        width: 650px;
+    }
+    .text{
+        bottom: 190px;
+        right: 350px;
+    }
+    .gradtx{
+        left: -16px;
+    }
+    .bg_grad{
+        left: 67px;
+    }
+    .bg_3{
+        top: 220px;
+    }
+    .bg_3 img{
+        width: 600px;
+        height: 450px;
+    }
+    .titl2{
+        left: 67px;
+    }
+    .bg_photo1{
+        left: 80px;
+    }
+    .bg1{
+        left: 110px;
+    }
+    .bg_grad4{
+        right: 280px;
+    }
+    .art_4{
+        right: 180px;
+    }
+}
+@media(max-width:1200px){
+    .s_body{
+        height:140vh;
+    }
+    .art_1{
+        top: 20%;
+        left: 25%;
+    }
+    .art_1 img{
+        width: 420px;
+        height: 510px;
+    }
+    .bg_1{
+        bottom: 130px;
+    }
+    .bg_1 img{
+        width: 650px;
+    }
+    .text{
+        bottom: 190px;
+        right: 350px;
+    }
+    .gradtx{
+        left: -16px;
+    }
+    .bg_grad{
+        left: 67px;
+    }
+    .bg_3{
+        top: 220px;
+    }
+    .bg_3 img{
+        width: 600px;
+        height: 450px;
+    }
+    .titl2{
+        left: 67px;
+    }
+    .bg_photo1{
+        left: 80px;
+    }
+    .bg1{
+        left: 110px;
+    }
+    .bg_grad4{
+        right: 280px;
+    }
+    .art_4{
+        right: 180px;
+    }
+}
+@media(max-width:1024px){
+    .bg_1{
+        bottom: 60px;
+    }
+    .bg_1 img{
+        width: 600px;
+    }
+    .text{
+        bottom: 130px;
+        right: 200px;
+    }
+    .text_1{
+        padding: 100px 40px;
+    }
+    .bg_2 img{
+        width: 450px;
+    }
+    .art_2{
+        right: 170px;
+    }
+    .bg_grad{
+        width: 50%;
+        left: 20px;
+    }
+    .art_3{
+        width: 400px;
+        height: 550px;
+        left: 80px;
+    }
+    .bg_photo{
+        width: 380px;
+        height: 580px;
+        right: 112px;
+        bottom: -20px;
+    }
+    .bg{
+        /* border: 6px solid; */
+        width: 70%;
+        height: 340px;
+    }
+    .text_2 button{
+        margin-top: 10px;
+    }
+    .titl1{
+        bottom: 250px;
+    }
+    .bg_photo{
+        bottom: 150px;
+    }
+
+    .bg1{
+        top: 100px;
+    }
+    .bg_photo1{
+        width: 350px;
+    }
+    .bg_grad4{
+        width: 50%;
+        height: 500px;
+        right: 50px;
+        top: 120px;
+    }
+    .bg_grad4 img{
+        width: 100%;
+        height: 250px;
+    }
+    .art_4 {
+        /* border: 8px solid; */
+        right:160px;
+        padding: 180px 0;
+        top: 0;
+        right: 120px;
+    }
+    .bg_4{
+        left: 80px;
+    }
+    .bgc{
+        left: 70px;
+    }
+    .ima1{
+        width: 300px;
+        left: 50px;
+    }
+    .ima2{
+        width: 280px;
+        left: 400px;
+    }
+    .text_4{
+        right: 20px;
+    }
+    .titl3{
+        bottom: 180px;
+        left: 50px;
+    }
+    .sect8{
+        margin-top: 40px;
+    }
+    .textgrad{
+        right: 25px;
+    }
+    .text_5{
+
+        bottom: -60px;
+    }
+}
+@media(max-width:912px){
+    .bg1{
+        width: 200px;
+    }
+    .bg_1{
+        bottom: 40px;
+    }
+    .bg_1 img{
+        width: 570px;
+    }
+    .text_1{
+        left: 150px;
+        font-size: 20px;
+    }
+    .decor{
+        margin: 110px -10px;
+    }
+    .bug{
+        left: 40%;
+    }
+    .bg{
+        width: 75%;
+        height: 350px;
+        bottom: 65px;
+        line-height:10px;
+    }
+    .bg_2{
+        right: 0;
+    }
+    .art_2{
+        right: 122px;
+    }
+    .bg_grad{
+        left: 30px;
+        height: 95%;
+    }
+    .text_2{
+        line-height: 1.4;
+        top: 250px;
+        right: 170px;
+    }
+    .text_2 p{
+        line-height: 1.7;
+    }
+    .bg_3{
+        top: 10px;
+        left: 0;
+    }
+    .bg_3 img{
+        width: 530px;
+        height: 550px;
+    }
+    .art_3{
+        width: 350px;
+        height: 100px;
+        left: 60px;
+        top: 30px;
+    }
+    .titl2{
+        left: 30px;
+        bottom: 300px;
+    }
+    .bg_photo{
+        bottom: -10px;
+    }
+    .bg_photo1{
+        width: 300px;
+        height: 550px;
+        left: 80px;
+        top: 50px;
+    }
+    .bg1{
+        width: 280px;
+        left: 110px;
+        top: 100px;
+        font-size: 18px;
+    }
+    .bg_grad4{
+        width: 40%;
+        height:500px;
+        right:155px;
+        top: 150px;
+    }
+    .art_4{
+        height: 650px;
+        right: 150px;
+        top: 30px;
+    }
+    .art_4 img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .text_3{
+        bottom: 150px;
+    }
+    .bg_photo2{
+        height: 550px;
+        bottom: 130px;
+    }
+    .text_boxs{
+        width: 50%;
+        left: 280px;
+    }
+    .dec1{
+        width: 20%;
+        left: -180px;
+    }
+    .t_x h1{
+        font-size: 45px;
+    }
+    .t_x p{
+        padding: 130px 0;
+        font-size: 20px;
+        transform: translate(-60px,-40px);
+    }
+    .bg_4{
+        bottom: 50px;
+        left: 20px;
+    }
+    .bg_4 img{
+        position: absolute;
+        width: 450px;
+        left: 200px;
+        bottom: 30px;
+    }
+    .bgc{
+        width: 530px;
+        left: 70px;
+    }
+    .ima1{
+        width: 210px;
+        height: 290px;
+        left: 50px;
+    }
+    .ima2{
+        width: 250px;
+        height: 340px;
+        left: 280px;
+    }
+    .text_4{
+        right: 20px;
+    }
+    .titl3{
+        width: 200px;
+        height: 50px;
+        text-align: end;
+        font-size: 22px;
+        bottom: 260px;
+        left: 50px;
+        padding: 0 20px;
+    }
+    .sect7{
+        height: 110vh;
+    }
+    .bg_photo3{
+        width: 55%;
+        height:44%;
+        top: 280px;
+    }
+    .bgc1{
+        width: 53%;
+        height: 30%;
+        top: 360px;
+    }
+    .bgc2{
+        width: 53%;
+        height: 27%;
+        top: 300px;
+    }
+    .sect8{
+        margin-top: -20px;
+    }
+    .bg_photo4{
+        width: 45%;
+        left: 35px;
+    }
+    .bg3{
+        width: 45%;
+        left: 130px;
+    }
+    .art_5{
+        width: 43%;
+        top: -40px;
+        left: 70px;
+    }
+    .titl4{
+        left: 35px;
+    }
+    .textgrad{
+        font-size: 18px;
+        right: 50px;
+    }
+    .text_5{
+        left: 30px;
+        bottom: -60px;
+    }
+
+}
+@media(max-width:768px){
+    .log_nav{
+        font-size: 20px;
+    }
+    .nav a i{
+        font-size: 35px;
+    }
+    .bg_1 img{
+        width: 500px;
+    }
+    .grady_1{
+        width:250px;
+        height:min-content 450px;
+        left: 13%;
+    }
+    .text{
+        right: 15px;
+    }
+    .bg_1{
+        bottom: 40px;
+    }
+    .bg_1 img{
+        width: 510px;
+    }
+    .text_1{
+        width: 100%;
+        left: 70px;
+        top: 50px;
+        font-size: 20px;
+    }
+    .decor{
+        margin: 155px -75px;
+    }
+    .bug{
+        left: 40%;
+    }
+    .bg{
+        width: 75%;
+        height: 350px;
+        bottom: 65px;
+        line-height:10px;
+    }
+    .bg_2{
+        width: 440px;
+        height: 300px;
+        right: 40px;
+    }
+    .art_2{
+        width: 350px;
+        height: 480px;
+        right: 75px;
+    }
+    .bg_grad{
+        left: 30px;
+        height: 95%;
+    }
+    .text_2{
+        font-size: 19px;
+        line-height: 1.4;
+        top: 250px;
+        right:100px;
+    }
+    .text_2 p{
+        line-height: 1.3;
+    }
+    .bg_3{
+        top: 10px;
+        left: 0;
+    }
+    .bg_3 img{
+        width: 500px;
+        height: 550px;
+    }
+    .art_3{
+        width: 330px;
+        height: 100px;
+        left: 60px;
+        top: 50px;
+    }
+    .titl2{
+        left: 30px;
+        bottom: 300px;
+    }
+    .bg_photo{
+        bottom: -10px;
+    }
+    .bg_photo1{
+        width: 300px;
+        height: 550px;
+        left: 30px;
+        top: 50px;
+    }
+    .bg1{
+        width: 280px;
+        left: 60px;
+        top: 100px;
+        font-size: 18px;
+    }
+    .bg_grad4{
+        width: 45%;
+        height:500px;
+        right:80px;
+        top: 150px;
+    }
+    .art_4{
+        height: 650px;
+        right: 35px;
+        top: 80px;
+        right: 115px;
+    }
+    .art_4 img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .text_3{
+        bottom: 150px;
+        right: 15px;
+    }
+    .bg_photo2{
+        height: 550px;
+        bottom: 130px;
+        right: 20px;
+    }
+    .bg2{
+        width: 80%;
+        height: 90%;
+        left: 70px;
+        top:10px;
+    }
+    .text_boxs{
+        width: 60%;
+        left: 220px;
+        line-height: 1.5;
+    }
+    .dec1{
+        width: 15%;
+        left: -125px;
+    }
+    .t_x h1{
+        font-size: 40px;
+        left: -90px;
+    }
+    .t_x p{
+        padding: 130px 0;
+        font-size: 20px;
+        transform: translate(-30px,-40px);
+    }
+    .sect6{
+        height: 230vh;
+    }
+    .bg_4{
+        transform: translate(-70px,-230px);
+
+    }
+    .bg_4 img{
+        position: absolute;
+        width: 450px;
+        left: 200px;
+        bottom: -70px;
+    }
+    .bgc{
+        width: 400px;
+        height: 150vh;
+        left: 280px;
+        top: 0;
+    }
+    .ima1{
+        width: 500px;
+        height: 480px;
+        left: 140px;
+    }
+    .ima2{
+        width: 500px;
+        height: 100px;
+        left: 140px;
+        top: 600px;
+    }
+    .text_4{
+        width: 70%;
+        right: 80px;
+        transform: translateY(1100px);
+    }
+    .titl3{
+        width: 280px;
+        height: 50px;
+        text-align: start;
+        align-content: center;
+        font-size: 22px;
+        transform: translateY(200px);
+        left: 140px;
+        padding: 0 20px;
+        bottom: 1150px;
+    }
+    .bg_photo3{
+        height: 40%;
+        width: 53%;
+        left: 30px;
+        top: 300px;
+    }
+    .bgc1{
+        height: 35%;
+        top: 380px;
+        left: 200px;
+    }
+    .bgc2{
+        width: 65%;
+        top: 350px;
+        left: 70px;
+    }
+    .sect8{
+        margin-top: 80px;
+    }
+    .bg_photo4{
+        width: 400px;
+        left: 80px;
+        top: 120px;
+    }
+    .bg3{
+        left: 200px;
+        top: 60px;
+    }
+    .art_5{
+        top:0;
+        left: 300px;
+    }
+    .titl4{
+        background: #a58243;
+        width: 350px;
+        height: fit-content;
+        position: absolute;
+        left: 80px;
+        top: 350px;
+        color: white;
+        font-size: 25px;
+        padding: 15px 20px;
+    }
+    .decor2{
+        width: 8%;
+        position: absolute;
+        left: 20px;
+    }
+    .textgrad{
+        width: 70%;
+        height: 350px;
+        top: 100%;
+        right:150px;
+        padding:80px;
+        justify-content: space-around;
+    }
+    .text_5{
+        width: 70%;
+        left: 75px;
+        bottom: -60px;
+    }
+}
+@media(max-width:596px){
+    .all{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .s_body{
+        position: unset;
+        flex-wrap: wrap;
+    }
+    .l_box{
+        width: 100%;
+        height: 70%;
+    }
+    .grady_1{
+        width:55%;
+        height: 500px;
+        transform: translate(-30px,150px);
+    }
+    .art_1{
+        transform: translate(-60px,150px);
+    }
+    .bg_1{
+        transform: translate(-150px,350px);
+    }
+    .text{
+        transform: translate(-140px,391px);
+    }
+    .sect_2{
+        position: unset;
+        flex-wrap: wrap;
+    }
+    .gradtx{
+        width: 100%;
+        justify-content: end;
+        margin-top: 10px;
+    }
+    .decor{
+        width: 8%;
+        margin: 105px -35px;
+    }
+    .text_1{
+        position: unset;
+        width: 80%;
+        height: 400px;
+    }
+    .bug{
+        width: 70%;
+        height: 600px;
+        position: unset;
+        background: #08323a73;
+        transform: translate(20px,380px);
+    }
+    .bg_2{
+        position: unset;
+        transform: translate(10px,-180px);
+    }
+    .art_2{
+        height: 550px;
+        transform: translate(-120px,400px);
+    }
+    .titl1{
+        transform: translate(0,40px);
+    }
+    .sect3{
+        /* position: unset; */
+        flex-wrap: wrap;
+    }
+    .bg_grad{
+        height: 350px;
+    }
+    .bg_photo{
+        height: 700px;
+        transform: translateY(135px);
+    }
+    .bg{
+        height: 63%;
+        background:#148197f3;
+        transform: translateY(40px);
+    }
+    .bg_3 img{
+        width: 480px;
+        height: 501px;
+    }
+    .text_2{
+        width: 70%;
+        line-height: normal;
+        transform: translate(10px, 240px);
+    }
+    .text_2 button{
+        margin: auto;
+    }
+    .bg_photo1{
+        width: 90%;
+        transform: translate(0,0);
+    }
+    .bg1{
+        width: 80%;
+        height: 550px;
+    }
+    .bg_grad4{
+        width: 500px;
+        transform: translate(15px,580px);
+    }
+    .art_4{
+        width: 400px;
+        transform: translate(-5px,550px);
+    }
+    .text_3{
+        transform: translateY(600px);
+    }
+    .bg_photo2{
+        width: 55%;
+        height: 550px;
+        bottom: 130px;
+        right: 20px;
+    }
+    .sect5{
+        top: 650px;
+    }
+    .bg2{
+        /* position: unset; */
+        width: 60%;
+        height: 70%;
+        left: 70px;
+        top:10px;
+    }
+    .text_boxs{
+        width: 80%;
+        height: 60%;
+        left: 50px;
+        top: 150px;
+        line-height: 1.5;
+        padding: 0 40px;
+    }
+    .dec1{
+        display: none;
+        width: 15%;
+        left: -125px;
+    }
+    .t_x h1{
+        font-size: 40px;
+        left:0;
+    }
+    .t_x p{
+        padding: 130px 0;
+        font-size: 20px;
+        transform: translate(0,10px);
+    }
+    .sect6{
+        height: 230vh;
+    }
+    .bg_4{
+        transform: translate(-70px,-230px);
+
+    }
+    .bg_4 img{
+        position: absolute;
+        width: 450px;
+        left: 200px;
+        bottom: -70px;
+    }
+    .bgc{
+        width: 400px;
+        height: 150vh;
+        left: 280px;
+        top: 0;
+    }
+    .ima1{
+        width: 500px;
+        height: 480px;
+        left: 140px;
+    }
+    .ima2{
+        width: 500px;
+        height: 100px;
+        left: 140px;
+        top: 600px;
+    }
+    .text_4{
+        width: 70%;
+        right: 80px;
+        transform: translateY(1100px);
+    }
+    .titl3{
+        width: 280px;
+        height: 50px;
+        text-align: start;
+        align-content: center;
+        font-size: 22px;
+        transform: translateY(200px);
+        left: 140px;
+        padding: 0 20px;
+        bottom: 1150px;
+    }
+    .bg_photo3{
+        height: 40%;
+        width: 53%;
+        left: 30px;
+        top: 300px;
+    }
+    .bgc1{
+        height: 35%;
+        top: 380px;
+        left: 200px;
+    }
+    .bgc2{
+        width: 65%;
+        top: 350px;
+        left: 70px;
+    }
+    .sect8{
+        margin-top: 80px;
+    }
+    .bg_photo4{
+        width: 400px;
+        left: 80px;
+        top: 120px;
+    }
+    .bg3{
+        left: 200px;
+        top: 60px;
+    }
+    .art_5{
+        top:0;
+        left: 300px;
+    }
+    .titl4{
+        background: #a58243;
+        width: 350px;
+        height: fit-content;
+        position: absolute;
+        left: 80px;
+        top: 350px;
+        color: white;
+        font-size: 25px;
+        padding: 15px 20px;
+    }
+    .decor2{
+        width: 8%;
+        position: absolute;
+        left: 20px;
+    }
+    .textgrad{
+        width: 70%;
+        height: 350px;
+        top: 100%;
+        right:150px;
+        padding:80px;
+        justify-content: space-around;
+    }
+    .text_5{
+        width: 70%;
+        left: 75px;
+        bottom: -60px;
+    }
+}
+@media(max-width:425px){
+    .log_nav{
+        font-size: 15px;
+    }
+    .l_box{
+        height: 60%;
+    }
+    .grady_1{
+        width:70%;
+        height: 400px;
+        transform: translate(-30px,150px);
+    }
+    .art_1{
+        width:200px;
+        transform: translate(-20px,175px);
+    }
+    .art_1 img{
+        width: 300px;
+        height: 400px;
+    }
+    .bg_1{
+        transform: translate(-120px,260px);
+    }
+    .bg_1 img{
+        width: 390px;
+    }
+    .text{
+        font-size: 40px;
+        transform: translate(-40px,290px);
+    }
+    .grady_1{
+        width:55%;
+        height: 500px;
+        transform: translate(-30px,150px);
+    }
+    .art_1{
+        transform: translate(-60px,150px);
+    }
+    .bg_1{
+        transform: translate(-150px,350px);
+    }
+    .text{
+        transform: translate(-140px,391px);
+    }
+    .sect_2{
+        position: unset;
+        flex-wrap: wrap;
+    }
+    .gradtx{
+        width: 100%;
+        justify-content: end;
+        margin-top: 10px;
+    }
+    .decor{
+        width: 15%;
+        margin: 107px -60px;
+    }
+    .text_1{
+        position: unset;
+        width: 75%;
+        height: 200px;
+        transform: translate(10px,20px);
+        padding: 80px 20px;
+    }
+    .bug{
+        width: 100%;
+        height: 600px;
+        position: unset;
+        background: #08323a73;
+        transform: translate(20px,495px);
+    }
+    .bg_2{
+        position: unset;
+        transform: translate(0,-150px);
+    }
+    .bg_2 img{
+        width: 430px;
+    }
+    .art_2{
+        width: 350px;
+        height: 460px;
+        transform: translate(40px,480px);
+    }
+    .titl1{
+        width:390px;
+        transform: translate(120px,140px);
+    }
+    .sect3{
+        /* position: unset; */
+        flex-wrap: wrap;
+        margin-top: 200px;
+    }
+    .bg_grad{
+        width: 100%;
+        height: 350px;
+        transform: translate(-8px,0);
+    }
+    .bg_photo{
+        height: 600px;
+        transform: translate(140px,160px);
+    }
+    .bg{
+        width: 85%;
+        height: 50%;
+        background:#0f6171;
+        transform: translate(70px,150px);
+    }
+    .bg_3{
+        transform: translate(15px,70px);
+    }
+    .bg_3 img{
+        width: 420px;
+        height: 475px;
+    }
+    .art_3{
+        width: 350px;
+        height: 370px;
+        transform: translate(-20px,-25px);
+    }
+    .titl2{
+        width: 350px;
+        padding: 15px;
+        transform: translate(10px,0);
+    }
+    .text_2{
+        width: 90%;
+        padding: 0 20px;
+        line-height: normal;
+        transform: translate(100px, 240px);
+    }
+    .text_2 button{
+        margin: auto;
+    }
+
+    .bg_photo1{
+        width: 95%;
+        transform: translate(40px,0);
+    }
+    .bg1{
+        width: 80%;
+        height: 550px;
+        transform: translate(75px,0);
+    }
+    .bg_grad4{
+        width: 400px;
+        height: 600px;
+        transform: translate(140px,600px);
+    }
+    .bg_grad4 img{
+        transform: translateY(-80px);
+    }
+    .art_4{
+        width: 350px;
+        height: 300px;
+        transform: translate(100px,550px);
+    }
+    .text_3{
+        transform: translate(80px,600px);
+    }
+    .sect4{
+        transform: translateY(300px);
+    }
+    .bg_grad4{
+        height: 670px;
+        top: 180px;
+        right: 90px;
+    }
+    .sect5{
+        top: 650px;
+        margin-top: 300px;
+    }
+    .bg_photo2{
+        width: 60%;
+        height: 200px;
+        bottom: 60px;
+    }
+    .bg2{
+        /* position: unset; */
+        width: 70%;
+        height: 40%;
+        left: 100px;
+        top:10px;
+        transform: rotate(220deg);
+    }
+    .text_boxs{
+        width: 80%;
+        height: 60%;
+        left: 50px;
+        top: 150px;
+        line-height: 1.5;
+        padding: 0 40px;
+    }
+    .dec1{
+        display: none;
+        width: 15%;
+        left: -125px;
+    }
+    .t_x h1{
+        font-size: 40px;
+        left:0;
+    }
+    .t_x p{
+        padding: 130px 0;
+        font-size: 20px;
+        transform: translate(0,10px);
+    }
+}
